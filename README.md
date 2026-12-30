@@ -59,6 +59,18 @@
   </tr>
 </table>
 
+## More projects
+
+| Project | What it does |
+|:--|:--|
+| [**qwen-python-lora**](https://github.com/siddharthvkutty/qwen-python-lora) | Fine-tunes Qwen2.5-Coder-7B with LoRA and QLoRA to make it better at Python |
+| [**nlp-stress-test**](https://github.com/siddharthvkutty/nlp-stress-test) | Tests three sentiment models on sarcasm, negation and ambiguity |
+| [**log-inferer**](https://github.com/siddharthvkutty/log-inferer) | Reads an error log and explains the likely cause in plain language |
+| [**pdfx**](https://github.com/siddharthvkutty/pdfx) | Merges, splits, reorders, compresses and converts PDFs offline |
+| [**password-audit-tool**](https://github.com/siddharthvkutty/password-audit-tool) | Rates a password by simulating the ways an attacker would guess it |
+| [**permissioned-blockchain**](https://github.com/siddharthvkutty/permissioned-blockchain) | Runs a small private blockchain with a wallet and mining page in the browser |
+| [**code-formatter**](https://github.com/siddharthvkutty/code-formatter) | Prettifies badly formatted code |
+
 ### Tech stack
 
 <p>
