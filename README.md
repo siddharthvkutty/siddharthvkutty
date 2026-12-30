@@ -71,14 +71,14 @@
 | [**permissioned-blockchain**](https://github.com/siddharthvkutty/permissioned-blockchain) | Runs a small private blockchain with a wallet and mining page in the browser |
 | [**code-formatter**](https://github.com/siddharthvkutty/code-formatter) | Prettifies badly formatted code |
 
-### Tech stack
+## Stack
 
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" />
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" />
-  <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" />
-</p>
+| Area | Tools |
+|:--|:--|
+| **Languages** | Python, Rust, Java, JavaScript, Shell, HTML and CSS |
+| **Machine learning** | PyTorch, Transformers, scikit-learn, bitsandbytes, GPTQ, Ollama |
+| **Apps and interfaces** | PySide6, tkinter, Flask, Streamlit, matplotlib |
+| **Systems and security** | Linux, Git, SQLite, paramiko, scapy |
 
 <br>
 
