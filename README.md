@@ -83,6 +83,6 @@
 <br>
 
 <p align="center">
-  <img height="160" src="https://github-stats-extended.vercel.app/api?username=siddharthvkutty&rank_icon=github&custom_title=My%20Stats&show_icons=true&include_all_commits=true&theme=transparent" />
-  <img height="160" src="https://github-stats-extended.vercel.app/api/top-langs?username=siddharthvkutty&layout=compact&langs_count=4&theme=transparent" />
+  <img height="160" alt="GitHub stats" src="https://github-stats-extended.vercel.app/api?username=siddharthvkutty&rank_icon=github&custom_title=My%20Stats&show_icons=true&include_all_commits=true&bg_color=000000&title_color=f6f7f9&text_color=c9ccd2&icon_color=ffc925&ring_color=0096ff&hide_border=true&border_radius=12">
+  <img height="160" alt="Most used languages" src="https://github-stats-extended.vercel.app/api/top-langs?username=siddharthvkutty&layout=compact&langs_count=4&bg_color=000000&title_color=f6f7f9&text_color=c9ccd2&hide_border=true&border_radius=12">
 </p>
