@@ -1,7 +1,19 @@
-<h1 align="center">Siddharth Kutty</h1>
+<p align="center">
+  <a href="https://siddharthvkutty.github.io">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner-still.webp">
+      <img src="assets/banner.webp" width="100%" alt="Siddharth Kutty, beside a glass disc showing coloured stress patterns as it is squeezed">
+    </picture>
+  </a>
+</p>
+
+<h3 align="center">I study how systems fail, from websites to language models,<br>and build tools that find the breaking point.</h3>
 
 <p align="center">
-  <a href="https://github.com/siddharthvkutty">github.com/siddharthvkutty</a>
+  <a href="https://siddharthvkutty.github.io"><b>Portfolio</b></a> &nbsp;·&nbsp;
+  <a href="https://siddharthvkutty.github.io/resume.pdf"><b>Resume</b></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/siddharth-kutty-86a647397/"><b>LinkedIn</b></a> &nbsp;·&nbsp;
+  <a href="https://siddharthvkutty.github.io/#contact"><b>Contact</b></a>
 </p>
 
 <br>
