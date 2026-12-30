@@ -18,18 +18,46 @@
 
 <br>
 
-### Featured projects
+## Featured projects
 
-| Project | Description |
-|---|---|
-| [pdfx](https://github.com/siddharthvkutty/pdfx) | A desktop PDF toolkit that works locally |
-| [adas](https://github.com/siddharthvkutty/adas) | A zero-dependency distributed multi-agent coding framework powered by local LLMs via Ollama |
-| [code-formatter](https://github.com/siddharthvkutty/code-formatter) | Prettifies badly formatted code |
-| [log-inferer](https://github.com/siddharthvkutty/log-inferer) | Lightweight LLM-powered log error inference tool |
-| [permissioned-blockchain](https://github.com/siddharthvkutty/permissioned-blockchain) | A self-contained permissioned blockchain network with a web GUI, built with Python and Flask |
-| [nlp-stress-test](https://github.com/siddharthvkutty/nlp-stress-test) | A stress test for three NLP models on linguistically difficult reviews |
-
-<br>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/siddharthvkutty/eloquent"><img src="assets/eloquent.webp" width="100%" alt="A chess position won by ELOquent, next to the value it learned for each piece"></a>
+      <h3><a href="https://github.com/siddharthvkutty/eloquent">ELOquent</a></h3>
+      <p>A chess engine that starts out knowing only the rules and learns from its own games.</p>
+      <p><sub>Rust</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/siddharthvkutty/site-watchdog"><img src="assets/site-watchdog.webp" width="100%" alt="Site Watchdog dashboard with outages marked in red on a shared timeline"></a>
+      <h3><a href="https://github.com/siddharthvkutty/site-watchdog">Site Watchdog</a></h3>
+      <p>Checks your websites from a small server and tells your phone when one breaks.</p>
+      <p><sub>Rust</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/siddharthvkutty/ssh-file-manager"><img src="assets/ssh-file-manager.webp" width="100%" alt="SSH Files browsing a folder on a server while a file uploads"></a>
+      <h3><a href="https://github.com/siddharthvkutty/ssh-file-manager">SSH Files</a></h3>
+      <p>A file manager for servers you reach over SSH. Pick a host and drag files across.</p>
+      <p><sub>Python</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/siddharthvkutty/adas"><img src="assets/adas.webp" width="100%" alt="ADAS dashboard showing a build approved on its second attempt"></a>
+      <h3><a href="https://github.com/siddharthvkutty/adas">ADAS</a></h3>
+      <p>Three local models turn a one-line description into a tested Python project.</p>
+      <p><sub>Python, Ollama</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <a href="https://github.com/siddharthvkutty/stressbench"><img src="assets/stressbench.webp" width="100%" alt="Pass rates for qwen2.5:7b on four tasks. It is reliable up to 4 steps, 1 style rule and about 12,000 tokens, and still reliable at 32 line items"></a>
+      <h3><a href="https://github.com/siddharthvkutty/stressbench">stressbench</a></h3>
+      <p>Makes a job steadily bigger until a local language model stops being reliable. These are the first results, for qwen2.5:7b, with 20 problems at each size.</p>
+      <p><sub>Python</sub></p>
+    </td>
+  </tr>
+</table>
 
 ### Tech stack
 
